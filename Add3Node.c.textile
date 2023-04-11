@@ -3,3 +3,9 @@
 /usr/bin/ld: /tmp/ccb7k62H.o: in function `main':
 Add3Node.c:(.text+0x55): undefined reference to `shm_open'
 collect2: error: ld returned 1 exit status
+☞ 컴파일할 때 -lrt 를 붙여줘야 함.
+
+2. structure를 malloc으로 메모리 할당 받는 방식 변경 필요할 듯
+→ 그냥 배열로???? 
+장점: 공유 메모리 시작 주소가 정해져 있으니, 깔끔하게 입력할 수 있을 듯
+단점: 1) 정렬 어려움? 2) 일정 개수(100개?) 넘어가면 추가할 수 없음 (이건, 공유 메모리 자체도 크기 설정을 직접 해주니, 단점이 아닐 듯)
