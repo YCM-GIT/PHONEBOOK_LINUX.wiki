@@ -1,0 +1,5 @@
+1. shm_open 제대로 안됨. (VScode에서 gcc로 컴파일)
+에러 메시지:
+/usr/bin/ld: /tmp/ccb7k62H.o: in function `main':
+Add3Node.c:(.text+0x55): undefined reference to `shm_open'
+collect2: error: ld returned 1 exit status
