@@ -9,3 +9,6 @@ collect2: error: ld returned 1 exit status
 → 그냥 배열로???? 
 장점: 공유 메모리 시작 주소가 정해져 있으니, 깔끔하게 입력할 수 있을 듯
 단점: 1) 정렬 어려움? 2) 일정 개수(100개?) 넘어가면 추가할 수 없음 (이건, 공유 메모리 자체도 크기 설정을 직접 해주니, 단점이 아닐 듯)
+
+stNode* ptr = address_of_list_variables->pHead;
+stList* ptr = address_of_list_variables;
