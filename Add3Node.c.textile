@@ -12,4 +12,4 @@ collect2: error: ld returned 1 exit status
 
 1) stNode* ptr = address_of_list_variables->pHead;
    stList* ptr = address_of_list_variables;
-2) 항목마다 공유메모리를 각각 생성 후 (malloc 대신) 직접 멤버값 입력. 
+2) 전화번호부 항목마다 공유메모리를 각각 생성 후 (malloc 대신) 직접 멤버값 입력. 
